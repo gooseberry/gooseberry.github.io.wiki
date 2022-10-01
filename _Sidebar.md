@@ -1,5 +1,5 @@
-#[[Home]]
+# [[Home]]
 
-#[[Supported Games]]
+# [[Supported Games]]
 
-##[[Descent II]]
+## [[Descent II]]
