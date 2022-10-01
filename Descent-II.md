@@ -1,32 +1,8 @@
----
-title: "Descent 2"
-permalink: /games/descent-2/
-excerpt: "Descent 2, like its predecessor, brings the idea of 6 degrees of freedom (6dof) to the first person genre.  Fast-paced 3 dimensional mazes that are filled with traps and robots intent on killing anything that moves create an environment designed to leave you lost and wondering which side is up while frantically fighting to stay alive."
-toc: false
-header:
-  overlay_image: /assets/images/descent_2_header.png
-  teaser: assets/images/descent_2_teaser.png
-  actions:
-    - label: "Store Page"
-      url: "https://gog.com/game/descent_2"
-gallery:
-  - url: /assets/images/descent-2-screen1.png
-    image_path: assets/images/descent-2-screen1-th.png
-    image_alt: "Loading Screen"
-  - url: /assets/images/descent-2-screen2.png
-    image_path: assets/images/descent-2-screen2-th.png
-    image_alt: "Main Menu"
-  - url: /assets/images/descent-2-screen3.png
-    image_path: assets/images/descent-2-screen3-th.png
-    image_alt: "In-game screenshot"
----
+Descent 2, like its predecessor, brings the idea of 6 degrees of freedom (6dof) to the first person genre.  Fast-paced 3 dimensional mazes that are filled with traps and robots intent on killing anything that moves create an environment designed to leave you lost and wondering which side is up while frantically fighting to stay alive."
 
-*A first person shooter developed by Parallax Software.*
-
-{% include gallery caption="Screenshots from the game on an ASUS Flip C434 running Chrome OS 81 with Crostini." %}
 
 # Requirements
-If you haven't yet installed smoke, head on over to the [Getting Started](/docs/getting-started/) section.  You'll find instructions on how to get your ChromeOS device ready to install this game.  After you've done that, follow the instructions below to get the game installed.
+If you haven't yet installed smoke, head on over to the [[Home]] page for instructions on how to get Smoke running on your chromebook.  You'll find instructions on how to get your ChromeOS device ready to install this game.  After you've done that, follow the instructions below to get the game installed.
 
 # Instructions
 
@@ -43,8 +19,7 @@ cd ~/git/smoke
 ansible-playbook -i hosts descent2.yml
 ~~~
 
-These instructions work only if you followed the steps outlined in the [Getting Started](/_docs/01-getting-started.md) section.  If you cloned the smoke repository into a different location, you will need to run the command from that directory.
-{: .notice}
+*These instructions work only if you followed the steps outlined in the [[Home]] page.  If you cloned the smoke repository into a different location, you will need to run the command from that directory.*
 
 The installation script will take a few minutes to complete.  Once the it's done, you can start the game by clicking on the *Descent 2* from the ChromeOS Application Launcher.  The icon will be located in a group labelled *Linux apps*.  Have Fun!
 
