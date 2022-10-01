@@ -47,7 +47,7 @@ Once LDE is fully deployed, you will be presented with a terminal screen.  From 
     cd ~/git
     git clone https://github.com/gooseberry/smoke.git
 
-The commands will take a few minutes to complete.  Once this step is done, you're all set to start installing any of the support GOG.com games onto your Chromebook.  Head on over to the [Supported Games](/games ) to get started.
+The commands will take a few minutes to complete.  Once this step is done, you're all set to start installing any of the support GOG.com games onto your Chromebook.  Head on over to the [Supported Games]() to get started.
 
 # Chrome Flags
 
