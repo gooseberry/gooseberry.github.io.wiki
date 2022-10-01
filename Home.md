@@ -1,11 +1,3 @@
----
-title: "Getting Started"
-permalink: /docs/getting-started/
-toc: false
-toc_label: " On this page"
-toc_icon: "file-alt"
----
-
 Smoke is a collection of [Ansible](https://docs.ansible.com) deployments roles, variables, and playbooks to automate the installation of various [GOG.com](https://gog.com) games on the Linux Development Environment (LDE) of a ChromeOS device.
 
 ## Description
